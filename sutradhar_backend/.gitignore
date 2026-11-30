@@ -1,0 +1,14 @@
+# Python / Django
+__pycache__/
+*.py[cod]
+*.sqlite3
+db.sqlite3
+.env
+.env.*
+!.env.example
+staticfiles/
+media/
+.venv/
+venv/
+*.log
+.pytest_cache/

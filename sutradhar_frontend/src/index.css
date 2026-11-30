@@ -1,0 +1,89 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+  }
+  body {
+    @apply bg-ink-50 text-ink-900 font-sans;
+    background-image: radial-gradient(rgba(13, 106, 76, 0.055) 0.8px, transparent 0.8px);
+    background-size: 22px 22px;
+  }
+  ::selection {
+    @apply bg-pulse-200 text-pulse-950;
+  }
+}
+
+@keyframes atlas-breathe {
+  0% {
+    opacity: 0.55;
+    transform: scale(1) translate3d(0, 0, 0);
+  }
+  50% {
+    opacity: 0.85;
+  }
+  100% {
+    opacity: 0.6;
+    transform: scale(1.06) translate3d(-1.5%, 1%, 0);
+  }
+}
+
+@layer utilities {
+  .animate-atlas-breathe {
+    animation: atlas-breathe 26s ease-in-out infinite alternate;
+    will-change: transform, opacity;
+  }
+  .font-display {
+    font-family: 'Sora', sans-serif;
+  }
+  .font-editorial {
+    font-family: 'DM Serif Display', Georgia, serif;
+  }
+  .grid-bg {
+    background-image:
+      linear-gradient(rgba(13, 106, 76, 0.07) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(13, 106, 76, 0.07) 1px, transparent 1px);
+    background-size: 28px 28px;
+  }
+  .grid-bg-fine {
+    background-image:
+      linear-gradient(rgba(13, 106, 76, 0.045) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(13, 106, 76, 0.045) 1px, transparent 1px);
+    background-size: 14px 14px;
+  }
+  .text-gradient {
+    background: linear-gradient(100deg, #103d2c 10%, #0d6a4c 58%, #c8943f 95%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+  }
+  .shimmer-text {
+    background: linear-gradient(90deg, rgba(100,116,139,0.85) 40%, #1f768b 50%, rgba(100,116,139,0.85) 60%);
+    background-size: 600px 100%;
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+    animation: shimmer 2.6s linear infinite;
+  }
+  .glass {
+    background: rgba(255, 254, 250, 0.82);
+    backdrop-filter: blur(14px);
+    -webkit-backdrop-filter: blur(14px);
+  }
+  .scrollbar-slim::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+  }
+  .scrollbar-slim::-webkit-scrollbar-track {
+    background: transparent;
+  }
+  .scrollbar-slim::-webkit-scrollbar-thumb {
+    @apply bg-ink-200 rounded-full;
+  }
+  .scrollbar-slim::-webkit-scrollbar-thumb:hover {
+    @apply bg-ink-300;
+  }
+}

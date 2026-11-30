@@ -1,0 +1,16 @@
+Django>=5.2,<5.3
+djangorestframework>=3.15,<3.17
+djangorestframework-simplejwt>=5.3,<6.0
+django-cors-headers>=4.3,<5.0
+django-filter>=25.2,<26.0
+drf-spectacular>=0.27,<1.0
+networkx>=3.2,<4.0
+requests>=2.31,<3.0
+python-dotenv>=1.0,<2.0
+psycopg[binary]>=3.1,<4.0
+gunicorn>=21.2,<24.0
+whitenoise>=6.6,<7.0
+
+# Optional: only `manage.py seed_worldpop --apply` needs GDAL zonal statistics.
+# Install separately with: pip install "rasterio>=1.4,<2.0"
+# rasterio>=1.4,<2.0
